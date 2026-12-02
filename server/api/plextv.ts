@@ -498,8 +498,8 @@ class PlexTvAPI extends ExternalAPI {
         }
       );
       const item =
-        matchesResponse.data.MediaContainer.Metadata?.[0] ??
-        matchesResponse.data.MediaContainer.Video?.[0];
+        matchesResponse.data.MediaContainer?.Metadata?.[0] ??
+        matchesResponse.data.MediaContainer?.Video?.[0];
       if (!item?.ratingKey) {
         return null;
       }
